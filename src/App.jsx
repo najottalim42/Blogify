@@ -25,7 +25,7 @@ const routes = createBrowserRouter([
     children: [{ path: '/login', element: <Login /> }],
   },
   {
-    path: 'admin',
+    path: '/admin',
     element: <AdminLayout />,
     children: [
       { index: true, element: <Dashboard /> },
